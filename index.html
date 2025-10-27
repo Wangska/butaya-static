@@ -5,45 +5,89 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AudioSpeak - Premium Speakers</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
+                <div class="logo-icon">🎵</div>
                 <h2>AudioSpeak</h2>
             </div>
             <ul class="nav-menu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#products">Products</a></li>
-                <li><a href="#features">Features</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#products" class="nav-link">Products</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
             </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
+            <div class="nav-actions">
+                <button class="btn-cart">🛒</button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Experience Sound Like Never Before</h1>
-            <p>Discover our premium collection of speakers designed to deliver crystal-clear audio and immersive sound experiences for every occasion.</p>
-            <div class="hero-buttons">
-                <button class="btn-primary">Shop Now</button>
-                <button class="btn-secondary">Learn More</button>
+        <div class="hero-background">
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
             </div>
         </div>
-        <div class="hero-image">
-            <div class="speaker-showcase">
-                <div class="speaker speaker-1"></div>
-                <div class="speaker speaker-2"></div>
-                <div class="speaker speaker-3"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">✨ Premium Audio Technology</div>
+                <h1>Sound That Moves You</h1>
+                <p>Immerse yourself in crystal-clear audio with our cutting-edge speaker collection. Every note, every beat, every moment enhanced.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Happy Users</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4.9★</span>
+                        <span class="stat-label">Rating</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24h</span>
+                        <span class="stat-label">Battery Life</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn-primary">
+                        <span>Explore Collection</span>
+                        <div class="btn-arrow">→</div>
+                    </button>
+                    <button class="btn-secondary">
+                        <span>Watch Demo</span>
+                        <div class="play-icon">▶</div>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="speaker-main">
+                    <div class="speaker-body">
+                        <div class="speaker-grill"></div>
+                        <div class="speaker-controls">
+                            <div class="control-btn"></div>
+                            <div class="control-btn"></div>
+                            <div class="control-btn"></div>
+                        </div>
+                    </div>
+                    <div class="sound-waves">
+                        <div class="wave wave-1"></div>
+                        <div class="wave wave-2"></div>
+                        <div class="wave wave-3"></div>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
@@ -51,37 +95,93 @@
     <!-- Products Section -->
     <section id="products" class="products">
         <div class="container">
-            <h2 class="section-title">Our Speaker Collection</h2>
+            <div class="section-header">
+                <div class="section-badge">Our Collection</div>
+                <h2 class="section-title">Premium Audio Solutions</h2>
+                <p class="section-subtitle">Discover our carefully curated selection of high-performance speakers</p>
+            </div>
             <div class="products-grid">
                 <div class="product-card">
                     <div class="product-image">
-                        <div class="speaker-preview bluetooth"></div>
+                        <div class="speaker-preview bluetooth">
+                            <div class="speaker-glow"></div>
+                        </div>
+                        <div class="product-badges">
+                            <span class="badge">Wireless</span>
+                        </div>
                     </div>
-                    <h3>Bluetooth Pro</h3>
-                    <p>Wireless freedom with premium sound quality. Perfect for home and outdoor use.</p>
-                    <div class="product-price">$299</div>
-                    <button class="btn-product">Add to Cart</button>
+                    <div class="product-info">
+                        <h3>Bluetooth Pro</h3>
+                        <p>Wireless freedom with premium sound quality. Perfect for home and outdoor use.</p>
+                        <div class="product-features">
+                            <span class="feature">24h Battery</span>
+                            <span class="feature">Waterproof</span>
+                            <span class="feature">Bluetooth 5.0</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$299</span>
+                            <span class="price-original">$399</span>
+                        </div>
+                        <button class="btn-product">
+                            <span>Add to Cart</span>
+                            <div class="btn-icon">+</div>
+                        </button>
+                    </div>
                 </div>
                 
                 <div class="product-card featured">
                     <div class="featured-badge">Best Seller</div>
                     <div class="product-image">
-                        <div class="speaker-preview studio"></div>
+                        <div class="speaker-preview studio">
+                            <div class="speaker-glow"></div>
+                        </div>
+                        <div class="product-badges">
+                            <span class="badge">Professional</span>
+                        </div>
                     </div>
-                    <h3>Studio Monitor</h3>
-                    <p>Professional-grade studio monitors for audiophiles and music producers.</p>
-                    <div class="product-price">$599</div>
-                    <button class="btn-product">Add to Cart</button>
+                    <div class="product-info">
+                        <h3>Studio Monitor</h3>
+                        <p>Professional-grade studio monitors for audiophiles and music producers.</p>
+                        <div class="product-features">
+                            <span class="feature">Hi-Fi Audio</span>
+                            <span class="feature">Studio Grade</span>
+                            <span class="feature">Low Latency</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$599</span>
+                        </div>
+                        <button class="btn-product">
+                            <span>Add to Cart</span>
+                            <div class="btn-icon">+</div>
+                        </button>
+                    </div>
                 </div>
                 
                 <div class="product-card">
                     <div class="product-image">
-                        <div class="speaker-preview portable"></div>
+                        <div class="speaker-preview portable">
+                            <div class="speaker-glow"></div>
+                        </div>
+                        <div class="product-badges">
+                            <span class="badge">Portable</span>
+                        </div>
                     </div>
-                    <h3>Portable Mini</h3>
-                    <p>Compact design with powerful sound. Take your music anywhere you go.</p>
-                    <div class="product-price">$149</div>
-                    <button class="btn-product">Add to Cart</button>
+                    <div class="product-info">
+                        <h3>Portable Mini</h3>
+                        <p>Compact design with powerful sound. Take your music anywhere you go.</p>
+                        <div class="product-features">
+                            <span class="feature">Compact</span>
+                            <span class="feature">12h Battery</span>
+                            <span class="feature">Lightweight</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">$149</span>
+                        </div>
+                        <button class="btn-product">
+                            <span>Add to Cart</span>
+                            <div class="btn-icon">+</div>
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
@@ -90,27 +190,43 @@
     <!-- Features Section -->
     <section id="features" class="features">
         <div class="container">
-            <h2 class="section-title">Why Choose AudioSpeak?</h2>
+            <div class="section-header">
+                <div class="section-badge">Why Choose Us</div>
+                <h2 class="section-title">Engineered for Excellence</h2>
+                <p class="section-subtitle">Every detail crafted for the ultimate audio experience</p>
+            </div>
             <div class="features-grid">
-                <div class="feature-item">
-                    <div class="feature-icon">🔊</div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-bg">🔊</div>
+                    </div>
                     <h3>Superior Sound Quality</h3>
                     <p>Advanced audio technology delivers crystal-clear sound with deep bass and crisp highs.</p>
+                    <div class="feature-highlight">Hi-Fi Audio</div>
                 </div>
-                <div class="feature-item">
-                    <div class="feature-icon">🔋</div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-bg">🔋</div>
+                    </div>
                     <h3>Long Battery Life</h3>
                     <p>Up to 24 hours of continuous playback on a single charge for uninterrupted listening.</p>
+                    <div class="feature-highlight">24h Playback</div>
                 </div>
-                <div class="feature-item">
-                    <div class="feature-icon">📱</div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-bg">📱</div>
+                    </div>
                     <h3>Smart Connectivity</h3>
                     <p>Seamless Bluetooth 5.0 connection with voice assistant integration and app control.</p>
+                    <div class="feature-highlight">Bluetooth 5.0</div>
                 </div>
-                <div class="feature-item">
-                    <div class="feature-icon">🛡️</div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <div class="icon-bg">🛡️</div>
+                    </div>
                     <h3>Durable Design</h3>
                     <p>Waterproof and dustproof construction built to withstand any environment.</p>
+                    <div class="feature-highlight">IPX7 Rated</div>
                 </div>
             </div>
         </div>
@@ -120,27 +236,40 @@
     <section id="about" class="about">
         <div class="container">
             <div class="about-content">
-                <div class="about-text">
-                    <h2>About AudioSpeak</h2>
-                    <p>For over a decade, AudioSpeak has been at the forefront of audio innovation, creating speakers that combine cutting-edge technology with elegant design. Our mission is to bring premium sound experiences to music lovers worldwide.</p>
-                    <p>Every speaker in our collection is meticulously crafted using the finest materials and latest audio engineering techniques. We believe that great sound should be accessible to everyone, which is why we offer a range of products to suit every budget and lifestyle.</p>
-                    <div class="stats">
-                        <div class="stat">
-                            <h3>50K+</h3>
-                            <p>Happy Customers</p>
+                <div class="about-visual">
+                    <div class="about-image">
+                        <div class="speaker-showcase">
+                            <div class="speaker speaker-1"></div>
+                            <div class="speaker speaker-2"></div>
+                            <div class="speaker speaker-3"></div>
                         </div>
-                        <div class="stat">
-                            <h3>15+</h3>
-                            <p>Years Experience</p>
-                        </div>
-                        <div class="stat">
-                            <h3>99%</h3>
-                            <p>Customer Satisfaction</p>
+                        <div class="floating-elements">
+                            <div class="element element-1">🎵</div>
+                            <div class="element element-2">🔊</div>
+                            <div class="element element-3">🎧</div>
                         </div>
                     </div>
                 </div>
-                <div class="about-image">
-                    <div class="about-speaker"></div>
+                <div class="about-text">
+                    <div class="section-badge">Our Story</div>
+                    <h2>Pioneering Audio Excellence</h2>
+                    <p>For over a decade, AudioSpeak has been at the forefront of audio innovation, creating speakers that combine cutting-edge technology with elegant design. Our mission is to bring premium sound experiences to music lovers worldwide.</p>
+                    <p>Every speaker in our collection is meticulously crafted using the finest materials and latest audio engineering techniques. We believe that great sound should be accessible to everyone.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">50K+</div>
+                            <div class="stat-label">Happy Customers</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">15+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">99%</div>
+                            <div class="stat-label">Satisfaction Rate</div>
+                        </div>
+                    </div>
+                    <button class="btn-outline">Learn More About Us</button>
                 </div>
             </div>
         </div>
@@ -149,29 +278,49 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2 class="section-title">Get in Touch</h2>
+            <div class="section-header">
+                <div class="section-badge">Get in Touch</div>
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">Have questions? We'd love to hear from you</p>
+            </div>
             <div class="contact-content">
                 <div class="contact-info">
-                    <h3>Contact Information</h3>
-                    <div class="contact-item">
-                        <span class="contact-icon">📧</span>
-                        <span>info@audiospeak.com</span>
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email Us</h3>
+                        <p>info@audiospeak.com</p>
+                        <span class="contact-label">We'll respond within 24 hours</span>
                     </div>
-                    <div class="contact-item">
-                        <span class="contact-icon">📞</span>
-                        <span>+1 (555) 123-4567</span>
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Call Us</h3>
+                        <p>+1 (555) 123-4567</p>
+                        <span class="contact-label">Mon-Fri 9AM-6PM EST</span>
                     </div>
-                    <div class="contact-item">
-                        <span class="contact-icon">📍</span>
-                        <span>123 Audio Street, Sound City, SC 12345</span>
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Visit Us</h3>
+                        <p>123 Audio Street, Sound City, SC 12345</p>
+                        <span class="contact-label">Showroom open daily</span>
                     </div>
                 </div>
-                <form class="contact-form">
-                    <input type="text" placeholder="Your Name" required>
-                    <input type="email" placeholder="Your Email" required>
-                    <textarea placeholder="Your Message" rows="5" required></textarea>
-                    <button type="submit" class="btn-primary">Send Message</button>
-                </form>
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">
+                            <span>Send Message</span>
+                            <div class="btn-arrow">→</div>
+                        </button>
+                    </form>
+                </div>
             </div>
         </div>
     </section>
@@ -180,40 +329,58 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <div class="footer-section">
-                    <h3>AudioSpeak</h3>
-                    <p>Premium speakers for the ultimate audio experience.</p>
-                </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#products">Products</a></li>
-                        <li><a href="#features">Features</a></li>
-                        <li><a href="#about">About</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Support</h4>
-                    <ul>
-                        <li><a href="#">Help Center</a></li>
-                        <li><a href="#">Warranty</a></li>
-                        <li><a href="#">Shipping</a></li>
-                        <li><a href="#">Returns</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Follow Us</h4>
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">🎵</div>
+                        <h3>AudioSpeak</h3>
+                    </div>
+                    <p>Premium speakers for the ultimate audio experience. Crafted with passion, designed for perfection.</p>
                     <div class="social-links">
-                        <a href="#">Facebook</a>
-                        <a href="#">Twitter</a>
-                        <a href="#">Instagram</a>
-                        <a href="#">YouTube</a>
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Products</h4>
+                        <ul>
+                            <li><a href="#">Bluetooth Speakers</a></li>
+                            <li><a href="#">Studio Monitors</a></li>
+                            <li><a href="#">Portable Audio</a></li>
+                            <li><a href="#">Accessories</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Warranty</a></li>
+                            <li><a href="#">Shipping Info</a></li>
+                            <li><a href="#">Returns</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Press</a></li>
+                            <li><a href="#">Contact</a></li>
+                        </ul>
                     </div>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2024 AudioSpeak. All rights reserved.</p>
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 AudioSpeak. All rights reserved.</p>
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
             </div>
         </div>
     </footer>
@@ -258,11 +425,27 @@
         }, observerOptions);
 
         // Observe elements for animation
-        document.querySelectorAll('.product-card, .feature-item, .about-content').forEach(el => {
+        document.querySelectorAll('.product-card, .feature-card, .about-content, .contact-card').forEach(el => {
             el.style.opacity = '0';
             el.style.transform = 'translateY(30px)';
             el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
             observer.observe(el);
+        });
+
+        // Add hover effects for buttons
+        document.querySelectorAll('.btn-primary, .btn-secondary, .btn-product').forEach(btn => {
+            btn.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-2px)';
+            });
+            btn.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Add floating animation to hero elements
+        const floatingElements = document.querySelectorAll('.floating-elements .element');
+        floatingElements.forEach((element, index) => {
+            element.style.animationDelay = `${index * 0.5}s`;
         });
     </script>
 </body>
